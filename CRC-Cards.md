@@ -3,7 +3,7 @@
 ### ProfileActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Displays QR Codes scanned by an account  | AccountDB  |
+| Displays QR Codes scanned by an account  | AccountCollection  |
 | Displays the username and contact information of the player  |  
 | Displays player ranking for the highest scoring unique QR code  |  
 | Displays sum of scores of QR Codes scanned by the player  |  
