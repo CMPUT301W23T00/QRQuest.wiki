@@ -72,3 +72,29 @@
 |------------------------------------------------------------------------------------------------------------------|-------------------|
 | Show players a feed to browse QR codes by other players                                                          | QRCodeActivity    |
 | Displays the amount of points obtained for a given QR code, as well as how many points each QR code is now worth |                   |
+
+# Camera
+
+## CameraController
+| **Responsibilities**                                                    | **Collaborators** |
+|-------------------------------------------------------------------------|-------------------|
+| Allow players to take photographs of QR code/barcode                    | PhotoModel        |
+| Allow players to choose between taking pictures of QR Codes or barcodes |                   |
+
+## CameraActivity
+| **Responsibilities**                                                     | **Collaborators** |
+|--------------------------------------------------------------------------|-------------------|
+| Allow players to cancel storing a photo                                  | CameraController  |
+| Allow players to opt out of having a geolocation associated with a photo | PhotoModel        |
+
+## PhotoModel
+| **Responsibilities**                          | **Collaborators** |
+|-----------------------------------------------|-------------------|
+| Stores information about images taken         | CameraController  |
+| Detects valid QR codes and barcodes           | QRCodeCollection  |
+| Stores the location where the photo was taken | Location          |
+
+## Image
+| **Responsibilities**                  | **Collaborators** |
+|---------------------------------------|-------------------|
+| Stores information about images taken | PhotoModel        |
