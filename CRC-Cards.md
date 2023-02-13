@@ -70,7 +70,7 @@
 ## FeedActivity
 | **Responsibilities**                                                                                             | **Collaborators** |
 |------------------------------------------------------------------------------------------------------------------|-------------------|
-| Show players a feed to browse QR codes by other players                                                          | QRCodeActivity    |
+| Shows players a feed to browse QR codes by other players                                                          | QRCodeActivity    |
 | Displays the amount of points obtained for a given QR code, as well as how many points each QR code is now worth |                   |
 
 # Camera
@@ -98,3 +98,21 @@
 | **Responsibilities**                  | **Collaborators** |
 |---------------------------------------|-------------------|
 | Stores information about images taken | PhotoModel        |
+
+# Map
+
+### MapActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Shows geolocation of nearby QR codes | Location |
+| Shows location of player |  
+
+### GeolocationController
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Allows player to search for nearby QR codes using geolocation | MapActivity |
+
+### Location
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Stores information of user's location | GeolocationController |
