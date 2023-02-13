@@ -44,14 +44,14 @@
 # QR Code
 
 ## QRCodeModel
-| **Responsibilities**                              | **Collaborators** |
-|---------------------------------------------------|-------------------|
-| Shows name of QR Code                             | PhotoModel        |
-| Shows visual of QR Code                           |                   |
-| Shows score of QR Code                            |                   |
-| Shows player comment(s)                           |                   |
-| Hashes QR codes                                   |                   |
-| Shows which players have scanned the same QR Code |                   |
+| **Responsibilities**                                 | **Collaborators** |
+|------------------------------------------------------|-------------------|
+| Displays name of the QR Code                         | PhotoModel        |
+| Displays visual of the QR Code                       |                   |
+| Displays score of the QR Code                        |                   |
+| Displays player comment(s) about QR Code             |                   |
+| Hashes QR codes                                      |                   |
+| Displays which players have scanned the same QR Code |                   |
 
 ## QRCodeCollection
 | **Responsibilities**                              | **Collaborators** |
@@ -88,13 +88,13 @@
 | Allows players to opt out of having a geolocation associated with a photo | PhotoModel        |
 
 ## PhotoModel
-| **Responsibilities**                          | **Collaborators** |
-|-----------------------------------------------|-------------------|
-| Stores information about images taken         | CameraController  |
-| Detects valid QR codes and barcodes           | QRCodeCollection  |
-| Stores the location where the photo was taken | Location          |
+| **Responsibilities**                            | **Collaborators** |
+|-------------------------------------------------|-------------------|
+| Displays information about images taken         | CameraController  |
+| Detects valid QR codes and barcodes             | QRCodeCollection  |
+| Displays the location where the photo was taken | Location          |
 
-## Image
+## ImageCollection
 | **Responsibilities**                  | **Collaborators** |
 |---------------------------------------|-------------------|
 | Stores information about images taken | PhotoModel        |
@@ -113,6 +113,6 @@
 | Allows the player to search for nearby QR codes using geolocation | MapActivity        |
 
 ### Location
-| **Responsibilities**                  | **Collaborators**     |
-| --------------------------------------| ----------------------|
-| Stores information of user's location | GeolocationController |
+| **Responsibilities**                           | **Collaborators**     |
+| -----------------------------------------------| ----------------------|
+| Stores information about the player's location | GeolocationController |
