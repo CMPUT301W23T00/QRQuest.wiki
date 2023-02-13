@@ -84,8 +84,8 @@
 ## CameraActivity
 | **Responsibilities**                                                     | **Collaborators** |
 |--------------------------------------------------------------------------|-------------------|
-| Allow players to cancel storing a photo                                  | CameraController  |
-| Allow players to opt out of having a geolocation associated with a photo | PhotoModel        |
+| Allows players to cancel storing a photo                                  | CameraController  |
+| Allows players to opt out of having a geolocation associated with a photo | PhotoModel        |
 
 ## PhotoModel
 | **Responsibilities**                          | **Collaborators** |
