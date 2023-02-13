@@ -1,44 +1,44 @@
 # Profile
 
 ### ProfileActivity
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| Displays QR Codes scanned by an account  | AccountCollection  |
-| Displays the username and contact information of the player  |  
-| Displays player ranking for the highest scoring unique QR code  |  
-| Displays sum of scores of QR Codes scanned by the player  |  
-| Displays total number of QR Codes scanned by the player |  
-| Displays highest and lowest scoring QR Codes scanned by the player |  
+| **Responsibilities**                                               | **Collaborators**  |
+| -------------------------------------------------------------------| -------------------|
+| Displays QR Codes scanned by an account                            | AccountCollection  |
+| Displays the username and contact information of the player        |                    |
+| Displays player ranking for the highest scoring unique QR code     |                    |
+| Displays sum of scores of QR Codes scanned by the player           |                    |
+| Displays total number of QR Codes scanned by the player            |                    |
+| Displays highest and lowest scoring QR Codes scanned by the player |                    |
 
 ### ProfileController
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
+| **Responsibilities**                                               | **Collaborators**|
+| -------------------------------------------------------------------| ---------------- |
 | Allows the player to comment on QR codes scanned by other players  | ProfileActivity  |
 
 ### ProfileSearchActivity
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
+| **Responsibilities**                                             | **Collaborators**  |
+| -----------------------------------------------------------------| -------------------|
 | Allows the player to search for other players by unique username | AccountCollection  |
 
 ### AccountController
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| Allows the player to decline recording geolocation | AccountCollection  |
-| Allows the player to change username  |  QRCodeModel |
-| Allows the player to add and remove QR Codes on their account |  
+| **Responsibilities**                                          | **Collaborators**  |
+| --------------------------------------------------------------| -------------------|
+| Allows the player to decline recording geolocation            | AccountCollection  |
+| Allows the player to change username                          | QRCodeModel        |
+| Allows the player to add and remove QR Codes on their account |                    |
 
 ### AccountCollection
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
+| **Responsibilities**                                        | **Collaborators**    |
+| ------------------------------------------------------------| ---------------------|
 | Stores the total amount of points accumulated by the player | LeaderBoardActivity  |
-| Stores the unique device id of the player  |  AccountController |
-| Stores the username and contact information of the player |  
+| Stores the unique device id of the player                   |  AccountController   |
+| Stores the username and contact information of the player   |                      |
 
 ### LeaderboardActivity
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
+| **Responsibilities**                                                                     | **Collaborators**  |
+| -----------------------------------------------------------------------------------------| -------------------|
 | Displays game-wide high-scores for the sum of scores for QR Codes scanned of all players | AccountCollection  |
-| Displays game-wide high-scores for individual scores of QR Codes scanned of all players  |  AccountController |
+| Displays game-wide high-scores for individual scores of QR Codes scanned of all players  | AccountController  |
 
 
 # QR Code
@@ -70,20 +70,20 @@
 ## FeedActivity
 | **Responsibilities**                                                                                             | **Collaborators** |
 |------------------------------------------------------------------------------------------------------------------|-------------------|
-| Shows players a feed to browse QR codes by other players                                                          | QRCodeActivity    |
+| Displays a feed to browse QR codes scanned by other players                                                      | QRCodeActivity    |
 | Displays the amount of points obtained for a given QR code, as well as how many points each QR code is now worth |                   |
 
 # Camera
 
 ## CameraController
-| **Responsibilities**                                                    | **Collaborators** |
-|-------------------------------------------------------------------------|-------------------|
-| Allows players to take photographs of a QR code/barcode                    | PhotoModel        |
+| **Responsibilities**                                                     | **Collaborators** |
+|--------------------------------------------------------------------------|-------------------|
+| Allows players to take photographs of a QR code/barcode                  | PhotoModel        |
 | Allows players to choose between taking pictures of QR Codes or barcodes |                   |
 
 ## CameraActivity
-| **Responsibilities**                                                     | **Collaborators** |
-|--------------------------------------------------------------------------|-------------------|
+| **Responsibilities**                                                      | **Collaborators** |
+|---------------------------------------------------------------------------|-------------------|
 | Allows players to cancel storing a photo                                  | CameraController  |
 | Allows players to opt out of having a geolocation associated with a photo | PhotoModel        |
 
@@ -102,17 +102,17 @@
 # Map
 
 ### MapActivity
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| Shows geolocation of nearby QR codes | Location |
-| Shows location of player |  
+| **Responsibilities**                    | **Collaborators**  |
+| ----------------------------------------| -------------------|
+| Displays geolocation of nearby QR codes | Location           |
+| Displays current location of the player |                    |
 
 ### GeolocationController
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| Allows player to search for nearby QR codes using geolocation | MapActivity |
+| **Responsibilities**                                              | **Collaborators**  |
+| ------------------------------------------------------------------| -------------------|
+| Allows the player to search for nearby QR codes using geolocation | MapActivity        |
 
 ### Location
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
+| **Responsibilities**                  | **Collaborators**     |
+| --------------------------------------| ----------------------|
 | Stores information of user's location | GeolocationController |
