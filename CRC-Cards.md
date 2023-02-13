@@ -78,8 +78,8 @@
 ## CameraController
 | **Responsibilities**                                                    | **Collaborators** |
 |-------------------------------------------------------------------------|-------------------|
-| Allow players to take photographs of QR code/barcode                    | PhotoModel        |
-| Allow players to choose between taking pictures of QR Codes or barcodes |                   |
+| Allows players to take photographs of a QR code/barcode                    | PhotoModel        |
+| Allows players to choose between taking pictures of QR Codes or barcodes |                   |
 
 ## CameraActivity
 | **Responsibilities**                                                     | **Collaborators** |
