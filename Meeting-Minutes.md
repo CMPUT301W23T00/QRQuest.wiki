@@ -12,6 +12,11 @@ TA Bhavya asked about our progress after Project Task 2. We informed him of our 
 
 ***
 
+### Team Meeting 5
+TA Bhavya asked about our progress after Project Task 3. We walked him through our github for the project and explained the task distribution. We showcased which tasks are to be completed by the Task 3 deadline and which tasks are left for Task 4. We also went through the eclass submission page for Task 4 and made sure all of the terms will be done.
+###### Recorded by Ashwin : On 3/8/2023
+
+***
 ### Team Meeting X
 Recording of meeting goes here
 ###### Recorded by Y : On Z
