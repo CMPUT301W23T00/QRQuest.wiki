@@ -6,6 +6,12 @@ TA Bhavya conducted our weekly meeting as usual. He asked us about our progress 
 
 ***
 
+### Team Meeting 3
+TA Bhavya quickly asked us to show us what we did for Project Task 2. We did he then asked if we finished assignment 1, we all confirmed that we did.
+###### Recorded by Kolby ML : On 2/15/2023
+
+***
+
 ### Team Meeting 4
 TA Bhavya asked about our progress after Project Task 2. We informed him of our task distribution and our intention of completing assigned tasks 4-5 days before the Project Task 3 deadline.
 ###### Recorded by Alif : On 3/1/2023
