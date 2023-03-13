@@ -13,4 +13,4 @@
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T00/projects/1/views/4)
 * [Storyboard](https://github.com/CMPUT301W23T00/QRQuest/wiki/Storyboard)
 * [UML Diagram](https://github.com/CMPUT301W23T00/QRQuest/wiki/CRC-Cards)
-* [Tools Used](https://github.com/CMPUT301W23T00/QRQuest/wiki/CRC-Cards)
+* [Tools Used](https://github.com/CMPUT301W23T00/QRQuest/wiki/Part-3-Tools-Used)
