@@ -23,9 +23,17 @@ TA Bhavya asked about our progress after Project Task 3. We walked him through o
 ###### Recorded by Ashwin : On 3/8/2023
 
 ***
+
 ### Team Meeting 6
 TA Bhavya asked to be shown a demo of the completed portion of the app from project part 3. We walked him through the app and showed the features that were added. He then asked for everyone to show their contribution to the app and the code used to implement it. Everyone went through their portion of the project and gave a brief explanation as to what role it played in the app. We momentarily discussed the project UML and Figma diagrams and how they should be updated accordingly as the project evolves.
 ###### Recorded by Derek : On 3/17/2023
+
+***
+
+### Team Meeting 7
+TA Bhavya explained the specifications of the part 4 demo which will occur on April 5th, 2023. We explained the task distributions for part 4 and asked some clarifying questions related to the part 4 demo and deliverable.
+###### Recorded by Julia : On 3/24/2023
+
 ***
 
 ### Team Meeting X
