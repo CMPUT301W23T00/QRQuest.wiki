@@ -15,3 +15,4 @@
 1. Firebase Storage: used to store location images in the cloud
 1. Firebase FireStore: Used to store user and qrcode information
 1. espresso: Used for testing
+1. picasso: Load image from the web and displays it
