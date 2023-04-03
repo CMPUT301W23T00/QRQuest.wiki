@@ -36,6 +36,11 @@ TA Bhavya explained the specifications of the part 4 demo which will occur on Ap
 
 ***
 
+### Team Meeting 8
+TA Bhavya went into more depth on the part 4 demo, explaining how we should structure our presentation and what is most important to present. We then went through the latest version of our app and he tested it, reporting any bugs he found. He also talked to each member about what their contributions to the project were so far and how far along we were on our tickets for project part 4. We finished by confirming that all of our issues would be completed by the project deadline.
+###### Recorded by Ashwin : On 4/03/2023
+
+***
 ### Team Meeting X
 Recording of meeting goes here
 ###### Recorded by Y : On Z
